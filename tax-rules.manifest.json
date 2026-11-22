@@ -1,0 +1,87 @@
+{
+  "format": "mon-patrimoine-regles",
+  "formatVersion": 1,
+  "keyId": "bf5c5aebcfc926e2",
+  "payload": {
+    "schema": 1,
+    "sequence": 1,
+    "publishedOn": "2026-11-22",
+    "taxYear": 2026,
+    "verifiedOn": "2026-11-22",
+    "appliedOn": null,
+    "ifi": {
+      "threshold": 130000000,
+      "scaleStart": 80000000,
+      "residenceAllowance": 3000
+    },
+    "crypto": {
+      "exemptionThreshold": 30500
+    },
+    "securities": {
+      "lossCarryYears": 10
+    },
+    "pfu": {
+      "rate": 31.4,
+      "confirmed": false
+    },
+    "sources": [
+      {
+        "topic": "ifi",
+        "label": "impots.gouv.fr, « Patrimoine taxable à l'IFI »",
+        "reference": "seuil d'assujettissement et patrimoine imposable."
+      },
+      {
+        "topic": "ifi",
+        "label": "impots.gouv.fr, « Calcul de l'IFI »",
+        "reference": "début du barème."
+      },
+      {
+        "topic": "ifi",
+        "label": "Formulaire 2042-IFI 2026",
+        "reference": "déclaration de l'impôt sur la fortune immobilière."
+      },
+      {
+        "topic": "ifi",
+        "label": "BOFiP BOI-PAT-IFI-20-40-10",
+        "reference": "dettes déductibles."
+      },
+      {
+        "topic": "ifi",
+        "label": "BOFiP BOI-PAT-IFI-20-20-20-10",
+        "reference": "évaluation des biens, abattement sur la résidence principale."
+      },
+      {
+        "topic": "crypto",
+        "label": "Article 150 VH bis du CGI",
+        "reference": "cessions d'actifs numériques ; Légifrance, identifiant LEGIARTI000038612228."
+      },
+      {
+        "topic": "crypto",
+        "label": "Formulaire 2086 et sa notice",
+        "reference": "cessions d'actifs numériques ; impots.gouv.fr, rubrique Formulaires."
+      },
+      {
+        "topic": "crypto",
+        "label": "BOFiP BOI-RPPM-PVBMC-30-20",
+        "reference": "plus-values de cession d'actifs numériques, compensation des plus et moins-values de la même année ; bofip.impots.gouv.fr."
+      },
+      {
+        "topic": "crypto",
+        "label": "Déclaration 2042 C",
+        "reference": "cryptoactifs : ligne 3AN (plus-value) ou 3BN (moins-value) ; option pour le barème progressif : case 3CN."
+      },
+      {
+        "topic": "titres",
+        "label": "Formulaire 2074 et sa notice",
+        "reference": "plus-values de cession de valeurs mobilières, report des moins-values sur les années suivantes ; impots.gouv.fr, rubrique Formulaires."
+      },
+      {
+        "topic": "pfu",
+        "label": "Taux global indicatif",
+        "reference": "valeur proposée par défaut, non confirmée par une source officielle : à vérifier sur impots.gouv.fr."
+      }
+    ],
+    "minAppVersion": "0.32.0"
+  },
+  "signature": "+MAFC++2yyOX2JHyoK74fk/JRGUvNSZLVgi+V3BnpT5WZmQ/gyulOxh9QFsCel+UYDNJb5poRMOZQanQdjhSDw=="
+}
