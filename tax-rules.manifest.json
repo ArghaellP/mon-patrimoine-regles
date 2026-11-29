@@ -4,10 +4,10 @@
   "keyId": "bf5c5aebcfc926e2",
   "payload": {
     "schema": 1,
-    "sequence": 1,
-    "publishedOn": "2026-11-22",
+    "sequence": 2,
+    "publishedOn": "2026-11-28",
     "taxYear": 2026,
-    "verifiedOn": "2026-11-22",
+    "verifiedOn": "2026-11-28",
     "appliedOn": null,
     "ifi": {
       "threshold": 130000000,
@@ -22,7 +22,117 @@
     },
     "pfu": {
       "rate": 31.4,
-      "confirmed": false
+      "confirmed": true
+    },
+    "arbitrage": {
+      "verifiedOn": "2026-11-28",
+      "nextReviewOn": "2027-02-01",
+      "savings": {
+        "livretA": {
+          "ratePct": 170,
+          "ceilingCents": 2295000,
+          "effectiveOn": "2026-08-01",
+          "nextReviewOn": "2027-02-01"
+        },
+        "ldds": {
+          "ratePct": 170,
+          "ceilingCents": 1200000,
+          "effectiveOn": "2026-08-01",
+          "nextReviewOn": "2027-02-01"
+        },
+        "lep": {
+          "ratePct": 250,
+          "ceilingCents": 1000000,
+          "effectiveOn": "2026-08-01",
+          "nextReviewOn": "2027-02-01"
+        }
+      },
+      "taxation": {
+        "incomeTaxPct": 1280,
+        "socialLevyPct": 1860,
+        "socialLevyLifeInsurancePct": 1720,
+        "lifeInsurance": {
+          "reducedRateYears": 8,
+          "reducedRatePct": 750,
+          "standardRatePct": 1280,
+          "allowanceSingleCents": 460000,
+          "allowanceCoupleCents": 920000,
+          "premiumsThresholdCents": 15000000
+        },
+        "pea": {
+          "exemptionYears": 5
+        }
+      },
+      "earlyRepayment": {
+        "thresholdCents": 1000000,
+        "windowMonths": 12,
+        "ratePctOverOneYear": 100,
+        "ratePctUnderOneYear": 50,
+        "regimeChangeOn": "2026-11-20"
+      },
+      "assumptions": {
+        "eurosFundNetPct": 263,
+        "equityGrossPct": 600,
+        "feesUcPct": 80,
+        "feesPeaPct": 20,
+        "feesCtoPct": 20
+      },
+      "sources": [
+        {
+          "id": "conso-l312-34",
+          "label": "Code de la consommation, article L312-34",
+          "reference": "remboursement anticipé : indemnité d'au plus 1 % ou 0,5 %, textes en vigueur avant et depuis le 20 novembre 2026 ; Légifrance.",
+          "verifiedOn": "2026-11-28"
+        },
+        {
+          "id": "conso-d312-15",
+          "label": "Code de la consommation, article D312-15",
+          "reference": "seuil d'exigibilité de l'indemnité : 10 000 € sur douze mois ; aucune modification trouvée depuis le 1er juillet 2016.",
+          "verifiedOn": "2026-11-28"
+        },
+        {
+          "id": "sp-a15818",
+          "label": "service-public.gouv.fr, page A15818",
+          "reference": "taux du Livret A, du LDDS et du LEP du 1er août 2026 au 31 janvier 2027 ; publiée le 15 juillet 2026.",
+          "verifiedOn": "2026-11-28"
+        },
+        {
+          "id": "cmf-plafonds",
+          "label": "Code monétaire et financier, articles R221-2, D221-103 et D221-46",
+          "reference": "plafonds de dépôts : Livret A 22 950 €, LDDS 12 000 €, LEP 10 000 €.",
+          "verifiedOn": "2026-11-28"
+        },
+        {
+          "id": "cgi-200a",
+          "label": "Code général des impôts, article 200 A",
+          "reference": "prélèvement forfaitaire unique : impôt de 12,8 % sur les gains.",
+          "verifiedOn": "2026-11-28"
+        },
+        {
+          "id": "css-l136-8",
+          "label": "Code de la sécurité sociale, article L136-8",
+          "reference": "contribution sociale généralisée de 10,6 %, maintenue à 9,2 % pour l'assurance vie ; prélèvements sociaux de 18,6 % et 17,2 %.",
+          "verifiedOn": "2026-11-28"
+        },
+        {
+          "id": "lfss-2026-art12",
+          "label": "Loi n° 2025-1403 du 30 décembre 2025, article 12",
+          "reference": "entrée en vigueur au 1er janvier 2026 de la hausse de la contribution sociale, hors produits acquis ou constatés avant cette date.",
+          "verifiedOn": "2026-11-28"
+        },
+        {
+          "id": "cgi-125-0a",
+          "label": "Code général des impôts, article 125-0 A",
+          "reference": "assurance vie : taux de 7,5 % à partir de 8 ans, abattement annuel de 4 600 € ou 9 200 €.",
+          "verifiedOn": "2026-11-28"
+        },
+        {
+          "id": "acpr-fonds-euros",
+          "label": "ACPR, revalorisation des contrats d'assurance vie 2025",
+          "reference": "rendement moyen 2025 des fonds en euros de 2,63 % ; rapport du 30 juin 2026 non relu directement, valeur confirmée par la presse spécialisée : à vérifier.",
+          "verifiedOn": "2026-11-28"
+        }
+      ]
     },
     "sources": [
       {
@@ -78,10 +188,45 @@
       {
         "topic": "pfu",
         "label": "Taux global indicatif",
-        "reference": "valeur proposée par défaut, non confirmée par une source officielle : à vérifier sur impots.gouv.fr."
+        "reference": "31,4 % : impôt de 12,8 % et prélèvements sociaux de 18,6 %, confirmés le 28 novembre 2026 par les textes cités ci-dessous."
+      },
+      {
+        "topic": "pfu",
+        "label": "Code général des impôts, article 200 A",
+        "reference": "prélèvement forfaitaire unique : impôt de 12,8 % sur les gains."
+      },
+      {
+        "topic": "pfu",
+        "label": "Code de la sécurité sociale, article L136-8",
+        "reference": "contribution sociale généralisée de 10,6 %, maintenue à 9,2 % pour l'assurance vie."
+      },
+      {
+        "topic": "pfu",
+        "label": "Loi n° 2025-1403 du 30 décembre 2025, article 12",
+        "reference": "entrée en vigueur au 1er janvier 2026 de la hausse de la contribution sociale, hors produits acquis avant cette date."
+      },
+      {
+        "topic": "arbitrage",
+        "label": "Code de la consommation, articles L312-34 et D312-15",
+        "reference": "remboursement anticipé d'un crédit à la consommation : indemnité d'au plus 1 % ou 0,5 %, seuil de 10 000 € sur douze mois."
+      },
+      {
+        "topic": "arbitrage",
+        "label": "Code monétaire et financier, articles R221-2, D221-103 et D221-46",
+        "reference": "plafonds du Livret A (22 950 €), du LDDS (12 000 €) et du LEP (10 000 €)."
+      },
+      {
+        "topic": "arbitrage",
+        "label": "service-public.gouv.fr, page A15818",
+        "reference": "taux du Livret A, du LDDS et du LEP du 1er août 2026 au 31 janvier 2027."
+      },
+      {
+        "topic": "arbitrage",
+        "label": "Code général des impôts, article 125-0 A",
+        "reference": "assurance vie : taux de 7,5 % à partir de 8 ans, abattement annuel de 4 600 € ou 9 200 €."
       }
     ],
-    "minAppVersion": "0.32.0"
+    "minAppVersion": "0.37.0"
   },
-  "signature": "+MAFC++2yyOX2JHyoK74fk/JRGUvNSZLVgi+V3BnpT5WZmQ/gyulOxh9QFsCel+UYDNJb5poRMOZQanQdjhSDw=="
+  "signature": "cqBKNkZ/yWT8cVf7TBy5iY6hfjQNv/Qxkko0/quUy5WfPCo+6eC0dLzO63psQOlXpe+ESO1S97o2lkxawJydBg=="
 }
