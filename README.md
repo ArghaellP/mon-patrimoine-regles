@@ -1,10 +1,11 @@
 # Mon patrimoine : règles fiscales publiées
 
-Ce dépôt public ne contient qu'un fichier : `tax-rules.manifest.json`, le manifeste signé des règles fiscales (IFI, plus-values) que l'application de bureau « Mon patrimoine » peut vérifier et appliquer sur demande de son utilisateur. Il ne contient ni code, ni donnée personnelle.
+Ce dépôt public ne contient qu'un fichier : `tax-rules.manifest.json`, le manifeste signé des règles fiscales et réglementaires (IFI, plus-values, comparatif « Rembourser ou placer ») que l'application de bureau « Mon patrimoine » peut vérifier et appliquer sur demande de son utilisateur. Il ne contient ni code, ni donnée personnelle.
 
 ## Contenu du manifeste
 
 - les paramètres réglementaires utilisés par les pages « IFI » et « Plus-values » : seuil et début de barème de l'IFI, abattement sur la résidence principale, franchise de cession des cryptoactifs, durée de report des moins-values, taux global indicatif ;
+- les paramètres du comparatif « Rembourser ou placer » (crédit à la consommation) : taux et plafonds du livret A, du LDDS et du LEP avec leur date d'effet et leur prochaine révision ; fiscalité des gains (prélèvement forfaitaire, prélèvements sociaux, assurance vie et PEA) ; règles de l'indemnité de remboursement anticipé (seuil, période de référence, taux plafonds, date du changement de régime) ; hypothèses de rendement et de frais proposées par défaut ;
 - l'année d'imposition visée, la date de vérification des sources, la date de publication, un numéro de séquence croissant et la version minimale de l'application requise ;
 - les références des sources officielles consultées (intitulés, sans lien).
 
@@ -14,7 +15,7 @@ Le manifeste est signé (Ed25519) par le mainteneur. L'application embarque la c
 
 ## Ce que ce n'est pas
 
-Une aide au suivi, pas un calcul d'impôt ni un conseil juridique, fiscal ou patrimonial. Les règles évoluent chaque année : vérifiez toujours les montants sur impots.gouv.fr.
+Une aide au suivi et à la décision, pas un calcul d'impôt ni un conseil juridique, fiscal, patrimonial ou en investissement. Les règles et les taux évoluent (les taux des livrets réglementés sont révisés au 1er février et au 1er août) : vérifiez toujours les montants sur impots.gouv.fr et service-public.gouv.fr.
 
 ## Confidentialité
 
