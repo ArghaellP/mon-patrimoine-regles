@@ -4,8 +4,8 @@
   "keyId": "bf5c5aebcfc926e2",
   "payload": {
     "schema": 1,
-    "sequence": 3,
-    "publishedOn": "2026-12-03",
+    "sequence": 4,
+    "publishedOn": "2026-12-12",
     "taxYear": 2026,
     "verifiedOn": "2026-11-28",
     "appliedOn": null,
@@ -146,6 +146,215 @@
         }
       ]
     },
+    "ir": {
+      "incomeYear": 2025,
+      "taxYear": 2026,
+      "verifiedOn": "2026-12-12",
+      "scale": [
+        {
+          "upToCents": 1160000,
+          "ratePct": 0
+        },
+        {
+          "upToCents": 2957900,
+          "ratePct": 1100
+        },
+        {
+          "upToCents": 8457700,
+          "ratePct": 3000
+        },
+        {
+          "upToCents": 18191700,
+          "ratePct": 4100
+        },
+        {
+          "upToCents": null,
+          "ratePct": 4500
+        }
+      ],
+      "decote": {
+        "singleCents": 89700,
+        "coupleCents": 148300,
+        "ratePct": 4525
+      },
+      "familyQuotient": {
+        "halfPartCapCents": 180700,
+        "singleParentFirstChildCapCents": 426200,
+        "invalidityComplementCents": 180100,
+        "widowComplementCents": 201100
+      },
+      "salaries": {
+        "ratePct": 1000,
+        "minCents": 50900,
+        "maxCents": 1455500
+      },
+      "pensions": {
+        "ratePct": 1000,
+        "minPerBeneficiaryCents": 45400,
+        "householdMaxCents": 443900
+      },
+      "overtime": {
+        "exemptCapCents": 750000
+      },
+      "elderly": {
+        "ageOver": 65,
+        "fullCents": 282200,
+        "fullIncomeCapCents": 1767000,
+        "halfCents": 141100,
+        "halfIncomeCapCents": 2843000
+      },
+      "property": {
+        "microThresholdCents": 1500000,
+        "microAllowancePct": 3000,
+        "globalDeficitCapCents": 1070000
+      },
+      "capital": {
+        "flatIncomeTaxPct": 1280,
+        "dividendAllowancePct": 4000
+      },
+      "socialLevies": {
+        "assetIncomePct": 1860,
+        "propertyIncomePct": 1720
+      },
+      "cehr": {
+        "single": [
+          {
+            "upToCents": 25000000,
+            "ratePct": 0
+          },
+          {
+            "upToCents": 50000000,
+            "ratePct": 300
+          },
+          {
+            "upToCents": null,
+            "ratePct": 400
+          }
+        ],
+        "couple": [
+          {
+            "upToCents": 50000000,
+            "ratePct": 0
+          },
+          {
+            "upToCents": 100000000,
+            "ratePct": 300
+          },
+          {
+            "upToCents": null,
+            "ratePct": 400
+          }
+        ]
+      },
+      "alimony": {
+        "adultChildCapCents": 685500
+      },
+      "donations": {
+        "standardPct": 6600,
+        "incomeCapPct": 2000,
+        "aidPct": 7500,
+        "aidCapBeforeCents": 100000,
+        "aidCapTotalCents": 200000
+      },
+      "homeEmployment": {
+        "ratePct": 5000,
+        "capCents": 1200000,
+        "firstYearCapCents": 1500000,
+        "perDependantCents": 150000,
+        "maxCents": 1500000,
+        "firstYearMaxCents": 1800000,
+        "invalidityCapCents": 2000000
+      },
+      "schooling": {
+        "collegeCents": 6100,
+        "lyceeCents": 15300,
+        "higherCents": 18300
+      },
+      "sme": {
+        "ratePct": 1800,
+        "capSingleCents": 5000000,
+        "capCoupleCents": 10000000
+      },
+      "cdhr": {
+        "singleThresholdCents": 25000000,
+        "coupleThresholdCents": 50000000
+      },
+      "nicheCapCents": 1000000,
+      "sources": [
+        {
+          "id": "loi-finances-2026",
+          "label": "Loi n° 2026-103 du 19 février 2026 de finances pour 2026",
+          "reference": "barème revalorisé de 0,9 % pour les revenus 2025 ; CDHR prorogée (art. 2), d'après le BOFiP (ACTU-2026-00104).",
+          "verifiedOn": "2026-12-12"
+        },
+        {
+          "id": "bareme",
+          "label": "CGI art. 197 ; brochure IR 2026, fiche de calcul 2041-NOTFC, rubrique 5",
+          "reference": "tranches de 11 600, 29 579, 84 577 et 181 917 € par part, taux de 0, 11, 30, 41 et 45 % ; service-public.gouv.fr F1419, vérifiée le 12 novembre 2026.",
+          "verifiedOn": "2026-12-12"
+        },
+        {
+          "id": "decote",
+          "label": "CGI art. 197, I-4 ; brochure IR 2026, aide-mémoire et fiche de calcul, rubrique 7",
+          "reference": "897 € (personne seule) ou 1 483 € (couple) moins 45,25 % de l'impôt brut.",
+          "verifiedOn": "2026-12-12"
+        },
+        {
+          "id": "quotient",
+          "label": "CGI art. 197, I-2 ; brochure IR 2026, fiche de calcul, rubrique 6",
+          "reference": "1 807 € par demi-part ; 4 262 € pour le premier enfant d'un parent isolé ; réductions complémentaires de 1 801 € (invalidité) et 2 011 € (veuf avec personne à charge).",
+          "verifiedOn": "2026-12-12"
+        },
+        {
+          "id": "salaires-pensions",
+          "label": "CGI art. 83 et 158 ; brochure IR 2026, aide-mémoire",
+          "reference": "déduction de 10 % sur salaires entre 509 € et 14 555 € ; abattement de 10 % sur pensions, minimum 454 € par bénéficiaire, 4 439 € pour le foyer ; heures supplémentaires exonérées dans la limite de 7 500 € (CGI art. 81 quater).",
+          "verifiedOn": "2026-12-12"
+        },
+        {
+          "id": "abattements-speciaux",
+          "label": "CGI art. 157 bis ; brochure IR 2026, fiche de calcul, rubrique 3",
+          "reference": "2 822 € si le revenu net global n'excède pas 17 670 €, 1 411 € jusqu'à 28 430 €, par personne de plus de 65 ans ou invalide.",
+          "verifiedOn": "2026-12-12"
+        },
+        {
+          "id": "foncier",
+          "label": "CGI art. 32 et 156 ; brochure IR 2026",
+          "reference": "micro-foncier jusqu'à 15 000 € de recettes, abattement de 30 % ; déficit imputable sur le revenu global de 10 700 €.",
+          "verifiedOn": "2026-12-12"
+        },
+        {
+          "id": "capitaux",
+          "label": "CGI art. 200 A et 158, 3-2° ; brochure IR 2026",
+          "reference": "prélèvement forfaitaire unique de 12,8 % ; abattement de 40 % sur les revenus distribués en cas d'option pour le barème (case 2OP).",
+          "verifiedOn": "2026-12-12"
+        },
+        {
+          "id": "prelevements-sociaux",
+          "label": "LFSS 2026, art. 12 ; CSS art. L136-8 ; brochure IR 2026, principales nouveautés et aide-mémoire",
+          "reference": "CSG de 10,6 % sur les revenus du patrimoine 2025, soit 18,6 % de prélèvements sociaux ; 9,2 % et 17,2 % pour les revenus fonciers, plus-values immobilières, assurance vie et épargne logement.",
+          "verifiedOn": "2026-12-12"
+        },
+        {
+          "id": "cehr-cdhr",
+          "label": "CGI art. 223 sexies et 224 ; brochure IR 2026",
+          "reference": "CEHR de 3 % au-delà de 250 000 € (personne seule) ou 500 000 € (couple), 4 % au-delà du double ; seuils de la CDHR de 250 000 € et 500 000 € de revenu fiscal de référence.",
+          "verifiedOn": "2026-12-12"
+        },
+        {
+          "id": "charges",
+          "label": "CGI art. 156, II-2° ; brochure IR 2026",
+          "reference": "pension alimentaire versée à un enfant majeur déductible dans la limite de 6 855 €.",
+          "verifiedOn": "2026-12-12"
+        },
+        {
+          "id": "reductions-credits",
+          "label": "CGI art. 200, 199 sexdecies, 199 quater F, 199 terdecies-0 A et 200-0 A ; brochure IR 2026, fiche de calcul, rubrique 9",
+          "reference": "dons 66 % dans la limite de 20 % du revenu imposable, 75 % jusqu'à 1 000 € (7UD) et 2 000 € au total (7UQ) ; emploi à domicile 50 %, 12 000 € plus 1 500 € par personne à charge, au plus 15 000 € (15 000 € et 18 000 € la première année, 20 000 € en cas d'invalidité) ; scolarité 61, 153 et 183 € ; PME 18 % dans la limite de 50 000 € ou 100 000 € ; plafonnement global de 10 000 €.",
+          "verifiedOn": "2026-12-12"
+        }
+      ]
+    },
     "sources": [
       {
         "topic": "ifi",
@@ -250,5 +459,5 @@
     ],
     "minAppVersion": "0.37.0"
   },
-  "signature": "W6umN2NprSWO6QcipK/XgieLePc9jq1ilF3VLKUmClS+cuz68tpxuXwNb27ayy61T0pQ5g7OqDSsL+owEp3vAQ=="
+  "signature": "CahZsPzrvXl1Ii/9xzkTAQoAIYaX4AxAFVUkWq1yXeBqKQ0RHFfTcse7SsEpKXrUru22ZozI1ByMpJr2bTdfBA=="
 }
