@@ -4,8 +4,8 @@
   "keyId": "bf5c5aebcfc926e2",
   "payload": {
     "schema": 1,
-    "sequence": 4,
-    "publishedOn": "2026-12-12",
+    "sequence": 5,
+    "publishedOn": "2026-12-16",
     "taxYear": 2026,
     "verifiedOn": "2026-11-28",
     "appliedOn": null,
@@ -181,7 +181,8 @@
         "halfPartCapCents": 180700,
         "singleParentFirstChildCapCents": 426200,
         "invalidityComplementCents": 180100,
-        "widowComplementCents": 201100
+        "widowComplementCents": 201100,
+        "raisedAloneCapCents": 107900
       },
       "salaries": {
         "ratePct": 1000,
@@ -302,8 +303,8 @@
         {
           "id": "quotient",
           "label": "CGI art. 197, I-2 ; brochure IR 2026, fiche de calcul, rubrique 6",
-          "reference": "1 807 € par demi-part ; 4 262 € pour le premier enfant d'un parent isolé ; réductions complémentaires de 1 801 € (invalidité) et 2 011 € (veuf avec personne à charge).",
-          "verifiedOn": "2026-12-12"
+          "reference": "1 807 € par demi-part ; 4 262 € pour le premier enfant d'un parent isolé ; 1 079 € pour la demi-part de la case L (personne seule ayant élevé seule un enfant) ; réductions complémentaires de 1 801 € (invalidité, ancien combattant) et 2 011 € (veuf avec personne à charge).",
+          "verifiedOn": "2026-12-15"
         },
         {
           "id": "salaires-pensions",
@@ -316,6 +317,12 @@
           "label": "CGI art. 157 bis ; brochure IR 2026, fiche de calcul, rubrique 3",
           "reference": "2 822 € si le revenu net global n'excède pas 17 670 €, 1 411 € jusqu'à 28 430 €, par personne de plus de 65 ans ou invalide.",
           "verifiedOn": "2026-12-12"
+        },
+        {
+          "id": "rattachement",
+          "label": "CGI art. 196 B ; brochure IR 2026, situation du foyer et fiche de calcul, abattements spéciaux",
+          "reference": "abattement de 6 855 € par personne rattachée (enfant marié, pacsé ou chargé de famille), 6 855 € / 2 par petit-enfant en résidence alternée.",
+          "verifiedOn": "2026-12-15"
         },
         {
           "id": "foncier",
@@ -353,8 +360,224 @@
           "reference": "dons 66 % dans la limite de 20 % du revenu imposable, 75 % jusqu'à 1 000 € (7UD) et 2 000 € au total (7UQ) ; emploi à domicile 50 %, 12 000 € plus 1 500 € par personne à charge, au plus 15 000 € (15 000 € et 18 000 € la première année, 20 000 € en cas d'invalidité) ; scolarité 61, 153 et 183 € ; PME 18 % dans la limite de 50 000 € ou 100 000 € ; plafonnement global de 10 000 €.",
           "verifiedOn": "2026-12-12"
         }
-      ]
+      ],
+      "attachedAllowanceCents": 685500
     },
+    "irArchive": [
+      {
+        "incomeYear": 2024,
+        "taxYear": 2025,
+        "verifiedOn": "2026-12-15",
+        "scale": [
+          {
+            "upToCents": 1149700,
+            "ratePct": 0
+          },
+          {
+            "upToCents": 2931500,
+            "ratePct": 1100
+          },
+          {
+            "upToCents": 8382300,
+            "ratePct": 3000
+          },
+          {
+            "upToCents": 18029400,
+            "ratePct": 4100
+          },
+          {
+            "upToCents": null,
+            "ratePct": 4500
+          }
+        ],
+        "decote": {
+          "singleCents": 88900,
+          "coupleCents": 147000,
+          "ratePct": 4525
+        },
+        "familyQuotient": {
+          "halfPartCapCents": 179100,
+          "singleParentFirstChildCapCents": 422400,
+          "invalidityComplementCents": 178500,
+          "widowComplementCents": 199300,
+          "raisedAloneCapCents": 106900
+        },
+        "salaries": {
+          "ratePct": 1000,
+          "minCents": 50400,
+          "maxCents": 1442600
+        },
+        "pensions": {
+          "ratePct": 1000,
+          "minPerBeneficiaryCents": 45000,
+          "householdMaxCents": 439900
+        },
+        "overtime": {
+          "exemptCapCents": 750000
+        },
+        "elderly": {
+          "ageOver": 65,
+          "fullCents": 279600,
+          "fullIncomeCapCents": 1751000,
+          "halfCents": 139800,
+          "halfIncomeCapCents": 2817000
+        },
+        "property": {
+          "microThresholdCents": 1500000,
+          "microAllowancePct": 3000,
+          "globalDeficitCapCents": 1070000
+        },
+        "capital": {
+          "flatIncomeTaxPct": 1280,
+          "dividendAllowancePct": 4000
+        },
+        "socialLevies": {
+          "assetIncomePct": 1720,
+          "propertyIncomePct": 1720
+        },
+        "cehr": {
+          "single": [
+            {
+              "upToCents": 25000000,
+              "ratePct": 0
+            },
+            {
+              "upToCents": 50000000,
+              "ratePct": 300
+            },
+            {
+              "upToCents": null,
+              "ratePct": 400
+            }
+          ],
+          "couple": [
+            {
+              "upToCents": 50000000,
+              "ratePct": 0
+            },
+            {
+              "upToCents": 100000000,
+              "ratePct": 300
+            },
+            {
+              "upToCents": null,
+              "ratePct": 400
+            }
+          ]
+        },
+        "alimony": {
+          "adultChildCapCents": 679400
+        },
+        "donations": {
+          "standardPct": 6600,
+          "incomeCapPct": 2000,
+          "aidPct": 7500,
+          "aidCapBeforeCents": 100000,
+          "aidCapTotalCents": 100000
+        },
+        "homeEmployment": {
+          "ratePct": 5000,
+          "capCents": 1200000,
+          "firstYearCapCents": 1500000,
+          "perDependantCents": 150000,
+          "maxCents": 1500000,
+          "firstYearMaxCents": 1800000,
+          "invalidityCapCents": 2000000
+        },
+        "schooling": {
+          "collegeCents": 6100,
+          "lyceeCents": 15300,
+          "higherCents": 18300
+        },
+        "sme": {
+          "ratePct": 1800,
+          "capSingleCents": 5000000,
+          "capCoupleCents": 10000000
+        },
+        "nicheCapCents": 1000000,
+        "attachedAllowanceCents": 679400,
+        "sources": [
+          {
+            "id": "loi-finances-2025",
+            "label": "Loi de finances pour 2025, art. 2",
+            "reference": "barème et seuils associés revalorisés de 1,8 % pour les revenus 2024 (brochure IR 2025 (revenus 2024), principales nouveautés).",
+            "verifiedOn": "2026-12-15"
+          },
+          {
+            "id": "bareme",
+            "label": "CGI art. 197 ; brochure IR 2025 (revenus 2024), fiche de calcul, rubrique 5",
+            "reference": "tranches de 11 497, 29 315, 83 823 et 180 294 € par part, taux de 0, 11, 30, 41 et 45 % ; BOI-IR-LIQ-20-10-20250414.",
+            "verifiedOn": "2026-12-15"
+          },
+          {
+            "id": "decote",
+            "label": "CGI art. 197, I-4 ; brochure IR 2025 (revenus 2024), aide-mémoire, cotisation d'impôt",
+            "reference": "889 € (personne seule) ou 1 470 € (couple) moins 45,25 % de l'impôt brut, si celui-ci est inférieur à 1 964 € ou 3 249 €.",
+            "verifiedOn": "2026-12-15"
+          },
+          {
+            "id": "quotient",
+            "label": "CGI art. 197, I-2 ; brochure IR 2025 (revenus 2024), aide-mémoire, situation et charges de famille",
+            "reference": "1 791 € par demi-part ; 4 224 € pour le premier enfant d'un parent isolé ; 1 069 € pour la demi-part de la case L ; réductions complémentaires de 1 785 € (invalidité, ancien combattant) et 1 993 € (veuf avec personne à charge).",
+            "verifiedOn": "2026-12-15"
+          },
+          {
+            "id": "salaires-pensions",
+            "label": "CGI art. 83, 158 et 81 quater ; brochure IR 2025 (revenus 2024), aide-mémoire",
+            "reference": "déduction de 10 % sur salaires entre 504 € et 14 426 € ; abattement de 10 % sur pensions, minimum 450 € par bénéficiaire, 4 399 € pour le foyer ; heures supplémentaires exonérées dans la limite de 7 500 €.",
+            "verifiedOn": "2026-12-15"
+          },
+          {
+            "id": "abattements-speciaux",
+            "label": "CGI art. 157 bis ; brochure IR 2025 (revenus 2024), aide-mémoire, cotisation d'impôt",
+            "reference": "2 796 € si le revenu net global n'excède pas 17 510 €, 1 398 € jusqu'à 28 170 €, par personne de plus de 65 ans ou invalide.",
+            "verifiedOn": "2026-12-15"
+          },
+          {
+            "id": "rattachement",
+            "label": "CGI art. 196 B ; brochure IR 2025 (revenus 2024), situation du foyer",
+            "reference": "abattement de 6 794 € par personne rattachée (enfant marié, pacsé ou chargé de famille), 6 794 € / 2 par petit-enfant en résidence alternée.",
+            "verifiedOn": "2026-12-15"
+          },
+          {
+            "id": "foncier",
+            "label": "CGI art. 32 et 156 ; brochure IR 2025 (revenus 2024), aide-mémoire et charges à déduire",
+            "reference": "micro-foncier jusqu'à 15 000 € de recettes, abattement de 30 % ; déficit imputable sur le revenu global de 10 700 €.",
+            "verifiedOn": "2026-12-15"
+          },
+          {
+            "id": "capitaux",
+            "label": "CGI art. 200 A et 158, 3-2° ; brochure IR 2025 (revenus 2024)",
+            "reference": "prélèvement forfaitaire unique de 12,8 % ; abattement de 40 % sur les revenus distribués en cas d'option pour le barème (case 2OP).",
+            "verifiedOn": "2026-12-15"
+          },
+          {
+            "id": "prelevements-sociaux",
+            "label": "CGI art. 1600-0 C, 1600-0 G et 235 ter ; brochure IR 2025 (revenus 2024), aide-mémoire",
+            "reference": "CSG 9,2 %, CRDS 0,5 % et prélèvement de solidarité 7,5 %, soit 17,2 % sur les revenus du patrimoine 2024 ; CSG déductible 6,8 %.",
+            "verifiedOn": "2026-12-15"
+          },
+          {
+            "id": "cehr-cdhr",
+            "label": "CGI art. 223 sexies ; brochure IR 2025 (revenus 2024), divers",
+            "reference": "CEHR de 3 % au-delà de 250 000 € (personne seule) ou 500 000 € (couple), 4 % au-delà du double ; CDHR sans objet pour les revenus 2024.",
+            "verifiedOn": "2026-12-15"
+          },
+          {
+            "id": "charges",
+            "label": "CGI art. 156, II-2° ; brochure IR 2025 (revenus 2024), aide-mémoire, charges déductibles",
+            "reference": "pension alimentaire versée à un enfant majeur déductible dans la limite de 6 794 €.",
+            "verifiedOn": "2026-12-15"
+          },
+          {
+            "id": "reductions-credits",
+            "label": "CGI art. 200, 199 sexdecies, 199 quater F, 199 terdecies-0 A et 200-0 A ; brochure IR 2025 (revenus 2024), aide-mémoire",
+            "reference": "dons 66 % dans la limite de 20 % du revenu imposable, 75 % jusqu'à 1 000 € (7UD) ; emploi à domicile 50 %, 12 000 € plus 1 500 € par enfant à charge, membre du foyer de plus de 65 ans ou ascendant APA, au plus 15 000 € (15 000 € et 18 000 € la première année, 20 000 € en cas d'invalidité) ; scolarité 61, 153 et 183 € ; PME 18 % dans la limite de 50 000 € ou 100 000 € ; plafonnement global de 10 000 €.",
+            "verifiedOn": "2026-12-15"
+          }
+        ]
+      }
+    ],
     "sources": [
       {
         "topic": "ifi",
@@ -459,5 +682,5 @@
     ],
     "minAppVersion": "0.37.0"
   },
-  "signature": "CahZsPzrvXl1Ii/9xzkTAQoAIYaX4AxAFVUkWq1yXeBqKQ0RHFfTcse7SsEpKXrUru22ZozI1ByMpJr2bTdfBA=="
+  "signature": "M8J6GDuTy/r7+ZFl3AQcvj1jAQ+/pUAqwajiHOzDT2j+/qRiZEXQBQLaGMl8IREor6QCVpgBLHz3qzaOSJ8eDg=="
 }
